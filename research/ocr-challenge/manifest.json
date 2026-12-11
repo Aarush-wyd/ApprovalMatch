@@ -1,0 +1,218 @@
+[
+  {
+    "file": "letter-clean.png",
+    "document": "letter",
+    "variant": "clean",
+    "expected": {
+      "account": "NEW-L801",
+      "percent": "75",
+      "determined": "2026-09-18",
+      "from": "2026-08-01",
+      "to": "2026-08-31"
+    }
+  },
+  {
+    "file": "letter-tilted.png",
+    "document": "letter",
+    "variant": "tilted",
+    "expected": {
+      "account": "NEW-L801",
+      "percent": "75",
+      "determined": "2026-09-18",
+      "from": "2026-08-01",
+      "to": "2026-08-31"
+    }
+  },
+  {
+    "file": "letter-shadow_blur.png",
+    "document": "letter",
+    "variant": "shadow_blur",
+    "expected": {
+      "account": "NEW-L801",
+      "percent": "75",
+      "determined": "2026-09-18",
+      "from": "2026-08-01",
+      "to": "2026-08-31"
+    }
+  },
+  {
+    "file": "statement-clean.png",
+    "document": "statement",
+    "variant": "clean",
+    "expected": {
+      "account": "NEW-S902",
+      "service": "2026-08-12",
+      "statement": "2026-10-03",
+      "original": "2480.00",
+      "balance": "620.00"
+    }
+  },
+  {
+    "file": "statement-tilted.png",
+    "document": "statement",
+    "variant": "tilted",
+    "expected": {
+      "account": "NEW-S902",
+      "service": "2026-08-12",
+      "statement": "2026-10-03",
+      "original": "2480.00",
+      "balance": "620.00"
+    }
+  },
+  {
+    "file": "statement-shadow_blur.png",
+    "document": "statement",
+    "variant": "shadow_blur",
+    "expected": {
+      "account": "NEW-S902",
+      "service": "2026-08-12",
+      "statement": "2026-10-03",
+      "original": "2480.00",
+      "balance": "620.00"
+    }
+  },
+  {
+    "file": "receipt-clean.png",
+    "document": "receipt",
+    "variant": "clean",
+    "expected": {
+      "account": "NEW-R703",
+      "paid": "500.00",
+      "refund": "125.00"
+    }
+  },
+  {
+    "file": "receipt-tilted.png",
+    "document": "receipt",
+    "variant": "tilted",
+    "expected": {
+      "account": "NEW-R703",
+      "paid": "500.00",
+      "refund": "125.00"
+    }
+  },
+  {
+    "file": "receipt-shadow_blur.png",
+    "document": "receipt",
+    "variant": "shadow_blur",
+    "expected": {
+      "account": "NEW-R703",
+      "paid": "500.00",
+      "refund": "125.00"
+    }
+  },
+  {
+    "file": "denied-clean.png",
+    "document": "denied",
+    "variant": "clean",
+    "expected": {
+      "account": "NEW-D604"
+    }
+  },
+  {
+    "file": "denied-tilted.png",
+    "document": "denied",
+    "variant": "tilted",
+    "expected": {
+      "account": "NEW-D604"
+    }
+  },
+  {
+    "file": "denied-shadow_blur.png",
+    "document": "denied",
+    "variant": "shadow_blur",
+    "expected": {
+      "account": "NEW-D604"
+    }
+  },
+  {
+    "file": "pending-clean.png",
+    "document": "pending",
+    "variant": "clean",
+    "expected": {
+      "account": "NEW-P505"
+    }
+  },
+  {
+    "file": "pending-tilted.png",
+    "document": "pending",
+    "variant": "tilted",
+    "expected": {
+      "account": "NEW-P505"
+    }
+  },
+  {
+    "file": "pending-shadow_blur.png",
+    "document": "pending",
+    "variant": "shadow_blur",
+    "expected": {
+      "account": "NEW-P505"
+    }
+  },
+  {
+    "file": "insurance-clean.png",
+    "document": "insurance",
+    "variant": "clean",
+    "expected": {
+      "account": "NEW-E406"
+    }
+  },
+  {
+    "file": "insurance-tilted.png",
+    "document": "insurance",
+    "variant": "tilted",
+    "expected": {
+      "account": "NEW-E406"
+    }
+  },
+  {
+    "file": "insurance-shadow_blur.png",
+    "document": "insurance",
+    "variant": "shadow_blur",
+    "expected": {
+      "account": "NEW-E406"
+    }
+  },
+  {
+    "file": "failed-clean.png",
+    "document": "failed",
+    "variant": "clean",
+    "expected": {
+      "account": "NEW-F307"
+    }
+  },
+  {
+    "file": "failed-tilted.png",
+    "document": "failed",
+    "variant": "tilted",
+    "expected": {
+      "account": "NEW-F307"
+    }
+  },
+  {
+    "file": "failed-shadow_blur.png",
+    "document": "failed",
+    "variant": "shadow_blur",
+    "expected": {
+      "account": "NEW-F307"
+    }
+  },
+  {
+    "file": "conflict-clean.png",
+    "document": "conflict",
+    "variant": "clean",
+    "expected": {}
+  },
+  {
+    "file": "conflict-tilted.png",
+    "document": "conflict",
+    "variant": "tilted",
+    "expected": {}
+  },
+  {
+    "file": "conflict-shadow_blur.png",
+    "document": "conflict",
+    "variant": "shadow_blur",
+    "expected": {}
+  }
+]

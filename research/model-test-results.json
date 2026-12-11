@@ -1,0 +1,731 @@
+{
+  "ready": true,
+  "date": "2026-10-24",
+  "scope": "Synthetic English printed documents; not patient or physical camera validation. OCR and classification model weights and thresholds are unchanged. Candidate-parser bugs were fixed during development; fields are scored against manually specified values.",
+  "ocr": {
+    "images": 16,
+    "cerPercent": 0.22,
+    "fieldCorrect": 53,
+    "fieldTotal": 56,
+    "typeCorrect": 16,
+    "rows": [
+      {
+        "file": "approval-clean.png",
+        "label": "approval",
+        "variant": "clean",
+        "expectedFields": {
+          "account": "TEST-A719",
+          "percent": "80",
+          "determined": "2026-09-12",
+          "from": "2026-08-01",
+          "to": "2026-08-31"
+        },
+        "extracted": "FICTIONAL DOCUMENT\n\nFinancial assistance approval\n\nYour request for assistance has been approved.\nAccount #: TEST-A719\n\nApproved discount: 80%\n\nDecision date: 2026-09-12\n\nCovered care from: 2026-08-01\n\nCovered care through: 2026-08-31\n\nKeep this letter for your records.\n",
+        "cer": 0,
+        "fields": [
+          {
+            "key": "account",
+            "expected": "TEST-A719",
+            "actual": "TEST-A719",
+            "correct": true
+          },
+          {
+            "key": "percent",
+            "expected": "80",
+            "actual": "80",
+            "correct": true
+          },
+          {
+            "key": "determined",
+            "expected": "2026-09-12",
+            "actual": "2026-09-12",
+            "correct": true
+          },
+          {
+            "key": "from",
+            "expected": "2026-08-01",
+            "actual": "2026-08-01",
+            "correct": true
+          },
+          {
+            "key": "to",
+            "expected": "2026-08-31",
+            "actual": "2026-08-31",
+            "correct": true
+          }
+        ],
+        "predictedType": "approval",
+        "ms": 523
+      },
+      {
+        "file": "approval-rotated.png",
+        "label": "approval",
+        "variant": "rotated",
+        "expectedFields": {
+          "account": "TEST-A719",
+          "percent": "80",
+          "determined": "2026-09-12",
+          "from": "2026-08-01",
+          "to": "2026-08-31"
+        },
+        "extracted": "FICTIONAL DOCUMENT\n\nFinancial assistance approval\n\nYour request for assistance has been approved.\nAccount #: TEST-A719\n\nApproved discount: 80%\n\nDecision date: 2026-09-12\n\nCovered care from: 2026-08-01\n\nCovered care through: 2026-08-31\n\nKeep this |etter for your records.\n",
+        "cer": 0.0038022813688212928,
+        "fields": [
+          {
+            "key": "account",
+            "expected": "TEST-A719",
+            "actual": "TEST-A719",
+            "correct": true
+          },
+          {
+            "key": "percent",
+            "expected": "80",
+            "actual": "80",
+            "correct": true
+          },
+          {
+            "key": "determined",
+            "expected": "2026-09-12",
+            "actual": "2026-09-12",
+            "correct": true
+          },
+          {
+            "key": "from",
+            "expected": "2026-08-01",
+            "actual": "2026-08-01",
+            "correct": true
+          },
+          {
+            "key": "to",
+            "expected": "2026-08-31",
+            "actual": "2026-08-31",
+            "correct": true
+          }
+        ],
+        "predictedType": "approval",
+        "ms": 405
+      },
+      {
+        "file": "approval-low_contrast.png",
+        "label": "approval",
+        "variant": "low_contrast",
+        "expectedFields": {
+          "account": "TEST-A719",
+          "percent": "80",
+          "determined": "2026-09-12",
+          "from": "2026-08-01",
+          "to": "2026-08-31"
+        },
+        "extracted": "FICTIONAL DOCUMENT\n\nFinancial assistance approval\n\nYour request for assistance has been approved.\nAccount #: TEST-A719\n\nApproved discount: 80%\n\nDecision date: 2026-09-12\n\nCovered care from: 2026-08-01\n\nCovered care through: 2026-08-31\n\nKeep this letter for your records.\n",
+        "cer": 0,
+        "fields": [
+          {
+            "key": "account",
+            "expected": "TEST-A719",
+            "actual": "TEST-A719",
+            "correct": true
+          },
+          {
+            "key": "percent",
+            "expected": "80",
+            "actual": "80",
+            "correct": true
+          },
+          {
+            "key": "determined",
+            "expected": "2026-09-12",
+            "actual": "2026-09-12",
+            "correct": true
+          },
+          {
+            "key": "from",
+            "expected": "2026-08-01",
+            "actual": "2026-08-01",
+            "correct": true
+          },
+          {
+            "key": "to",
+            "expected": "2026-08-31",
+            "actual": "2026-08-31",
+            "correct": true
+          }
+        ],
+        "predictedType": "approval",
+        "ms": 416
+      },
+      {
+        "file": "approval-small_blurred.png",
+        "label": "approval",
+        "variant": "small_blurred",
+        "expectedFields": {
+          "account": "TEST-A719",
+          "percent": "80",
+          "determined": "2026-09-12",
+          "from": "2026-08-01",
+          "to": "2026-08-31"
+        },
+        "extracted": "FICTIONAL DOCUMENT\nFinancial assistance approval\n\nYour request for assistance has been approved.\nAccount #: TESTAT19\n\nApproved discount: 80%\n\nDecision date: 2026-09-12\n\nCovered care from: 2026-08-01\nCovered care through: 2026-08-31\n\nKeep this letter for your records.\n",
+        "cer": 0.0076045627376425855,
+        "fields": [
+          {
+            "key": "account",
+            "expected": "TEST-A719",
+            "actual": "TESTAT19",
+            "correct": false
+          },
+          {
+            "key": "percent",
+            "expected": "80",
+            "actual": "80",
+            "correct": true
+          },
+          {
+            "key": "determined",
+            "expected": "2026-09-12",
+            "actual": "2026-09-12",
+            "correct": true
+          },
+          {
+            "key": "from",
+            "expected": "2026-08-01",
+            "actual": "2026-08-01",
+            "correct": true
+          },
+          {
+            "key": "to",
+            "expected": "2026-08-31",
+            "actual": "2026-08-31",
+            "correct": true
+          }
+        ],
+        "predictedType": "approval",
+        "ms": 203
+      },
+      {
+        "file": "bill-clean.png",
+        "label": "bill",
+        "variant": "clean",
+        "expectedFields": {
+          "account": "TEST-B482",
+          "service": "2026-08-17",
+          "statement": "2026-10-02",
+          "original": "1250.00",
+          "balance": "250.00"
+        },
+        "extracted": "FICTIONAL DOCUMENT\n\nPatient billing statement\n\nPlease pay the outstanding balance.\nAccount #: TEST-B482\n\nDate of Service: 08/17/2026\n\nStatement date: 10/02/2026\n\nAmount before assistance: $1,250.00\nCurrent balance: $250.00\n\nInsurance adjustments are listed separately.\n",
+        "cer": 0,
+        "fields": [
+          {
+            "key": "account",
+            "expected": "TEST-B482",
+            "actual": "TEST-B482",
+            "correct": true
+          },
+          {
+            "key": "service",
+            "expected": "2026-08-17",
+            "actual": "2026-08-17",
+            "correct": true
+          },
+          {
+            "key": "statement",
+            "expected": "2026-10-02",
+            "actual": "2026-10-02",
+            "correct": true
+          },
+          {
+            "key": "original",
+            "expected": "1250.00",
+            "actual": "1250.00",
+            "correct": true
+          },
+          {
+            "key": "balance",
+            "expected": "250.00",
+            "actual": "250.00",
+            "correct": true
+          }
+        ],
+        "predictedType": "bill",
+        "ms": 408
+      },
+      {
+        "file": "bill-rotated.png",
+        "label": "bill",
+        "variant": "rotated",
+        "expectedFields": {
+          "account": "TEST-B482",
+          "service": "2026-08-17",
+          "statement": "2026-10-02",
+          "original": "1250.00",
+          "balance": "250.00"
+        },
+        "extracted": "FICTIONAL DOCUMENT\n\npatient billing statement\n\nplease pay the outstanding palance.\nAccount #: TEST-B482\n\nDate of Service: 08/17/2026\n\nStatement date: 10/02/2026\n\nAmount pefore assistance: $1,250.00\ncurrent balance: $250.00\n\nInsurance adjustments are listed separately.\n",
+        "cer": 0.007633587786259542,
+        "fields": [
+          {
+            "key": "account",
+            "expected": "TEST-B482",
+            "actual": "TEST-B482",
+            "correct": true
+          },
+          {
+            "key": "service",
+            "expected": "2026-08-17",
+            "actual": "2026-08-17",
+            "correct": true
+          },
+          {
+            "key": "statement",
+            "expected": "2026-10-02",
+            "actual": "2026-10-02",
+            "correct": true
+          },
+          {
+            "key": "original",
+            "expected": "1250.00",
+            "actual": null,
+            "correct": false
+          },
+          {
+            "key": "balance",
+            "expected": "250.00",
+            "actual": "250.00",
+            "correct": true
+          }
+        ],
+        "predictedType": "bill",
+        "ms": 369
+      },
+      {
+        "file": "bill-low_contrast.png",
+        "label": "bill",
+        "variant": "low_contrast",
+        "expectedFields": {
+          "account": "TEST-B482",
+          "service": "2026-08-17",
+          "statement": "2026-10-02",
+          "original": "1250.00",
+          "balance": "250.00"
+        },
+        "extracted": "FICTIONAL DOCUMENT\n\nPatient billing statement\n\nPlease pay the outstanding balance.\nAccount #: TEST-B482\n\nDate of Service: 08/17/2026\n\nStatement date: 10/02/2026\n\nAmount before assistance: $1,250.00\nCurrent balance: $250.00\n\nInsurance adjustments are listed separately.\n",
+        "cer": 0,
+        "fields": [
+          {
+            "key": "account",
+            "expected": "TEST-B482",
+            "actual": "TEST-B482",
+            "correct": true
+          },
+          {
+            "key": "service",
+            "expected": "2026-08-17",
+            "actual": "2026-08-17",
+            "correct": true
+          },
+          {
+            "key": "statement",
+            "expected": "2026-10-02",
+            "actual": "2026-10-02",
+            "correct": true
+          },
+          {
+            "key": "original",
+            "expected": "1250.00",
+            "actual": "1250.00",
+            "correct": true
+          },
+          {
+            "key": "balance",
+            "expected": "250.00",
+            "actual": "250.00",
+            "correct": true
+          }
+        ],
+        "predictedType": "bill",
+        "ms": 401
+      },
+      {
+        "file": "bill-small_blurred.png",
+        "label": "bill",
+        "variant": "small_blurred",
+        "expectedFields": {
+          "account": "TEST-B482",
+          "service": "2026-08-17",
+          "statement": "2026-10-02",
+          "original": "1250.00",
+          "balance": "250.00"
+        },
+        "extracted": "FICTIONAL DOCUMENT\nPatient billing statement\n\nPlease pay the outstanding balance.\nAccount #: TEST-8482\n\nDate of Service: 08/17/2026\n\nStatement date: 10/02/2026\n\nAmount before assistance: $1,250.00\nCurrent balance: $250.00\n\nInsurance adjustments are listed separately.\n",
+        "cer": 0.003816793893129771,
+        "fields": [
+          {
+            "key": "account",
+            "expected": "TEST-B482",
+            "actual": "TEST-8482",
+            "correct": false
+          },
+          {
+            "key": "service",
+            "expected": "2026-08-17",
+            "actual": "2026-08-17",
+            "correct": true
+          },
+          {
+            "key": "statement",
+            "expected": "2026-10-02",
+            "actual": "2026-10-02",
+            "correct": true
+          },
+          {
+            "key": "original",
+            "expected": "1250.00",
+            "actual": "1250.00",
+            "correct": true
+          },
+          {
+            "key": "balance",
+            "expected": "250.00",
+            "actual": "250.00",
+            "correct": true
+          }
+        ],
+        "predictedType": "bill",
+        "ms": 192
+      },
+      {
+        "file": "payment-clean.png",
+        "label": "payment",
+        "variant": "clean",
+        "expectedFields": {
+          "account": "TEST-C356",
+          "paid": "375.00",
+          "refund": "25.00"
+        },
+        "extracted": "FICTIONAL DOCUMENT\n\nPayment receipt\n\nWe received your card payment for this account.\nAccount #: TEST-C356\n\nPayment amount: $375.00\n\nRefunds received: $25.00\n\nTransaction confirmation: TX-721\n\nRetain this receipt for your records.\n",
+        "cer": 0,
+        "fields": [
+          {
+            "key": "account",
+            "expected": "TEST-C356",
+            "actual": "TEST-C356",
+            "correct": true
+          },
+          {
+            "key": "paid",
+            "expected": "375.00",
+            "actual": "375.00",
+            "correct": true
+          },
+          {
+            "key": "refund",
+            "expected": "25.00",
+            "actual": "25.00",
+            "correct": true
+          }
+        ],
+        "predictedType": "payment",
+        "ms": 334
+      },
+      {
+        "file": "payment-rotated.png",
+        "label": "payment",
+        "variant": "rotated",
+        "expectedFields": {
+          "account": "TEST-C356",
+          "paid": "375.00",
+          "refund": "25.00"
+        },
+        "extracted": "FICTIONAL DOCUMENT\n\npayment receipt\n\nWe received your card payment for this account.\nAccount #: TEST-C356\n\npayment amount: $375.00\n\nRefunds received: $25.00\n\nTransaction confirmation: TX-721\n\nRetain this receipt for your records.\n",
+        "cer": 0,
+        "fields": [
+          {
+            "key": "account",
+            "expected": "TEST-C356",
+            "actual": "TEST-C356",
+            "correct": true
+          },
+          {
+            "key": "paid",
+            "expected": "375.00",
+            "actual": "375.00",
+            "correct": true
+          },
+          {
+            "key": "refund",
+            "expected": "25.00",
+            "actual": "25.00",
+            "correct": true
+          }
+        ],
+        "predictedType": "payment",
+        "ms": 322
+      },
+      {
+        "file": "payment-low_contrast.png",
+        "label": "payment",
+        "variant": "low_contrast",
+        "expectedFields": {
+          "account": "TEST-C356",
+          "paid": "375.00",
+          "refund": "25.00"
+        },
+        "extracted": "FICTIONAL DOCUMENT\n\nPayment receipt\n\nWe received your card payment for this account.\nAccount #: TEST-C356\n\nPayment amount: $375.00\n\nRefunds received: $25.00\n\nTransaction confirmation: TX-721\n\nRetain this receipt for your records.\n",
+        "cer": 0,
+        "fields": [
+          {
+            "key": "account",
+            "expected": "TEST-C356",
+            "actual": "TEST-C356",
+            "correct": true
+          },
+          {
+            "key": "paid",
+            "expected": "375.00",
+            "actual": "375.00",
+            "correct": true
+          },
+          {
+            "key": "refund",
+            "expected": "25.00",
+            "actual": "25.00",
+            "correct": true
+          }
+        ],
+        "predictedType": "payment",
+        "ms": 350
+      },
+      {
+        "file": "payment-small_blurred.png",
+        "label": "payment",
+        "variant": "small_blurred",
+        "expectedFields": {
+          "account": "TEST-C356",
+          "paid": "375.00",
+          "refund": "25.00"
+        },
+        "extracted": "FICTIONAL DOCUMENT\nPayment receipt\n\nWe received your card payment for this account.\nAccount #: TEST-C356\n\nPayment amount: $375.00\n\nRefunds received: $25.00\n\nTransaction confirmation: TX-721\n\nRetain this receipt for your records.\n",
+        "cer": 0,
+        "fields": [
+          {
+            "key": "account",
+            "expected": "TEST-C356",
+            "actual": "TEST-C356",
+            "correct": true
+          },
+          {
+            "key": "paid",
+            "expected": "375.00",
+            "actual": "375.00",
+            "correct": true
+          },
+          {
+            "key": "refund",
+            "expected": "25.00",
+            "actual": "25.00",
+            "correct": true
+          }
+        ],
+        "predictedType": "payment",
+        "ms": 162
+      },
+      {
+        "file": "eob-clean.png",
+        "label": "eob",
+        "variant": "clean",
+        "expectedFields": {
+          "account": "TEST-D628"
+        },
+        "extracted": "FICTIONAL DOCUMENT\n\nExplanation of benefits - not a bill\n\nYour health plan processed this claim.\nAccount #: TEST-D628\n\nAllowed amount: $920.00\n\nDeductible and coinsurance apply.\n\nThe provider will send a separate bill.\n\nThis statement explains insurance benefits.\n",
+        "cer": 0,
+        "fields": [
+          {
+            "key": "account",
+            "expected": "TEST-D628",
+            "actual": "TEST-D628",
+            "correct": true
+          }
+        ],
+        "predictedType": "eob",
+        "ms": 387
+      },
+      {
+        "file": "eob-rotated.png",
+        "label": "eob",
+        "variant": "rotated",
+        "expectedFields": {
+          "account": "TEST-D628"
+        },
+        "extracted": "FICTIONAL DOCUMENT\n\nExplanation of benefits - not a bill\n\nYour health plan processed this claim.\nAccount #: TEST-D628\n\nAllowed amount: $920.00\n\nDeductible and coinsurance apply\n\nThe provider will send a separate bill.\n\nThis statement explains insurance penefits.\n",
+        "cer": 0.007782101167315175,
+        "fields": [
+          {
+            "key": "account",
+            "expected": "TEST-D628",
+            "actual": "TEST-D628",
+            "correct": true
+          }
+        ],
+        "predictedType": "eob",
+        "ms": 364
+      },
+      {
+        "file": "eob-low_contrast.png",
+        "label": "eob",
+        "variant": "low_contrast",
+        "expectedFields": {
+          "account": "TEST-D628"
+        },
+        "extracted": "FICTIONAL DOCUMENT\n\nExplanation of benefits - not a bill\n\nYour health plan processed this claim.\nAccount #: TEST-D628\n\nAllowed amount: $920.00\n\nDeductible and coinsurance apply.\n\nThe provider will send a separate bill.\n\nThis statement explains insurance benefits.\n",
+        "cer": 0,
+        "fields": [
+          {
+            "key": "account",
+            "expected": "TEST-D628",
+            "actual": "TEST-D628",
+            "correct": true
+          }
+        ],
+        "predictedType": "eob",
+        "ms": 384
+      },
+      {
+        "file": "eob-small_blurred.png",
+        "label": "eob",
+        "variant": "small_blurred",
+        "expectedFields": {
+          "account": "TEST-D628"
+        },
+        "extracted": "FICTIONAL DOCUMENT\nExplanation of benefits - not a bill\n\nYour health plan processed this claim.\nAccount #: TEST-D628\n\nAllowed amount: $920.00\nDeductible and coinsurance apply.\n\nThe provider will send a separate bill\n\nThis statement explains insurance benefits.\n",
+        "cer": 0.0038910505836575876,
+        "fields": [
+          {
+            "key": "account",
+            "expected": "TEST-D628",
+            "actual": "TEST-D628",
+            "correct": true
+          }
+        ],
+        "predictedType": "eob",
+        "ms": 194
+      }
+    ]
+  },
+  "router": {
+    "total": 16,
+    "correct": 16,
+    "answered": 16,
+    "baseline": 13,
+    "matrix": {
+      "approval": {
+        "approval": 4,
+        "bill": 0,
+        "payment": 0,
+        "eob": 0,
+        "unknown": 0
+      },
+      "bill": {
+        "approval": 0,
+        "bill": 4,
+        "payment": 0,
+        "eob": 0,
+        "unknown": 0
+      },
+      "payment": {
+        "approval": 0,
+        "bill": 0,
+        "payment": 4,
+        "eob": 0,
+        "unknown": 0
+      },
+      "eob": {
+        "approval": 0,
+        "bill": 0,
+        "payment": 0,
+        "eob": 4,
+        "unknown": 0
+      }
+    },
+    "trainCount": 48,
+    "abstained": 0
+  },
+  "challenge": {
+    "total": 12,
+    "correct": 7,
+    "baselineCorrect": 6,
+    "rows": [
+      {
+        "truth": "approval",
+        "text": "Your hospital approved financial assistance for eligible services. The final charity care determination grants a discount on patient responsibility.",
+        "predicted": "approval",
+        "baseline": "approval"
+      },
+      {
+        "truth": "bill",
+        "text": "Current patient billing statement. Balance due after insurance payments and adjustments. Please pay the outstanding hospital invoice.",
+        "predicted": "bill",
+        "baseline": "bill"
+      },
+      {
+        "truth": "payment",
+        "text": "Refund receipt. The hospital returned your overpayment to the original payment card. Transaction confirmation attached.",
+        "predicted": "payment",
+        "baseline": "payment"
+      },
+      {
+        "truth": "eob",
+        "text": "Insurance explanation of benefits. This is not a bill. Your health plan processed the claim and applied deductible and coinsurance.",
+        "predicted": "eob",
+        "baseline": "eob"
+      },
+      {
+        "truth": "unknown",
+        "text": "Your financial assistance application is pending review. This notice is not an approval. No discount has been determined.",
+        "predicted": "approval",
+        "baseline": "approval"
+      },
+      {
+        "truth": "unknown",
+        "text": "Financial assistance denied. Your charity care request was not approved. Contact the hospital for reconsideration.",
+        "predicted": "approval",
+        "baseline": "approval"
+      },
+      {
+        "truth": "unknown",
+        "text": "The payment has failed. No funds were received. This is not a payment receipt.",
+        "predicted": "payment",
+        "baseline": "payment"
+      },
+      {
+        "truth": "unknown",
+        "text": "Approved assistance and payment receipt with insurance explanation of benefits. Mixed records merged into one document.",
+        "predicted": "eob",
+        "baseline": "eob"
+      },
+      {
+        "truth": "unknown",
+        "text": "Soccer practice begins at four. Bring shoes and water.",
+        "predicted": "unknown",
+        "baseline": "unknown"
+      },
+      {
+        "truth": "unknown",
+        "text": "Invoice for a bicycle repair. Balance due after payment. Transaction receipt and refund policy enclosed.",
+        "predicted": "payment",
+        "baseline": "payment"
+      },
+      {
+        "truth": "unknown",
+        "text": "Your account password reset request was approved. Security confirmation and reference attached.",
+        "predicted": "unknown",
+        "baseline": "approval"
+      },
+      {
+        "truth": "unknown",
+        "text": "Please send more documentation. No decision yet.",
+        "predicted": "unknown",
+        "baseline": "unknown"
+      }
+    ]
+  }
+}

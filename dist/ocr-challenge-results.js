@@ -1,0 +1,1 @@
+export const OCR_CHALLENGE={"date":"2026-10-24","images":24,"layouts":8,"variants":3,"correct":46,"total":51,"unexpected":3,"exactDocuments":20,"scope":"New synthetic printed English layouts with manually specified gold fields, tilt, reduced size, blur, and simulated shading. Same developer authored the challenge; not independent or physical camera validation."};

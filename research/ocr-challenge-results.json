@@ -1,0 +1,436 @@
+{
+  "summary": {
+    "date": "2026-10-24",
+    "images": 24,
+    "layouts": 8,
+    "variants": 3,
+    "correct": 46,
+    "total": 51,
+    "unexpected": 3,
+    "exactDocuments": 20,
+    "scope": "New synthetic printed English layouts with manually specified gold fields, tilt, reduced size, blur, and simulated shading. Same developer authored the challenge; not independent or physical camera validation."
+  },
+  "rows": [
+    {
+      "file": "letter-clean.png",
+      "document": "letter",
+      "variant": "clean",
+      "expected": {
+        "account": "NEW-L801",
+        "percent": "75",
+        "determined": "2026-09-18",
+        "from": "2026-08-01",
+        "to": "2026-08-31"
+      },
+      "actual": {
+        "account": "NEW-L801",
+        "percent": "75",
+        "determined": "2026-09-18",
+        "from": "2026-08-01",
+        "to": "2026-08-31"
+      },
+      "correct": 5,
+      "total": 5,
+      "unexpected": [],
+      "text": "FICTIONAL TEST DOCUMENT\n\nFINANCIAL ASSISTANCE APPROVED\n\nYour approved care discount is recorded below.\nAccount #: NEW-L801\n\nApproved discount: 75%\n\nDecision date: 09/18/2026\n\nCoverage start: 08/01/2026\n\nCoverage end: 08/31/2026\n\n"
+    },
+    {
+      "file": "letter-tilted.png",
+      "document": "letter",
+      "variant": "tilted",
+      "expected": {
+        "account": "NEW-L801",
+        "percent": "75",
+        "determined": "2026-09-18",
+        "from": "2026-08-01",
+        "to": "2026-08-31"
+      },
+      "actual": {
+        "account": "NEW-L801",
+        "percent": "75",
+        "determined": "2026-09-18",
+        "from": "2026-08-01",
+        "to": "2026-08-31"
+      },
+      "correct": 5,
+      "total": 5,
+      "unexpected": [],
+      "text": "FICTIONAL TEST DOCUMENT\n\nFINANCIAL ASSISTANCE APPROVED\n\nYour approved care discount is recorded below,\nAccount #: NEW-L801\n\nApproved discount: 75%\n\nDecision date: 09/18/2026\n\nCoverage start: 08/01/2026\n\nCoverage end: 08/31/2026\n\n"
+    },
+    {
+      "file": "letter-shadow_blur.png",
+      "document": "letter",
+      "variant": "shadow_blur",
+      "expected": {
+        "account": "NEW-L801",
+        "percent": "75",
+        "determined": "2026-09-18",
+        "from": "2026-08-01",
+        "to": "2026-08-31"
+      },
+      "actual": {
+        "account": "NEW-L801",
+        "percent": "75",
+        "determined": "2026-09-18",
+        "from": "2026-08-01",
+        "to": "2026-08-31"
+      },
+      "correct": 5,
+      "total": 5,
+      "unexpected": [],
+      "text": "TIONAL TEST DOCUME\n\nFINANCIAL ASSISTANCE APPROVED\n\nYour approved care discount is recorded below.\nAccount #: NEW-L801\n\nApproved discount: 75%\n\nDecision date: 09/18/2026\n\nCoverage start: 08/01/2026\n\nCoverage end: 08/31/2026\n\n"
+    },
+    {
+      "file": "statement-clean.png",
+      "document": "statement",
+      "variant": "clean",
+      "expected": {
+        "account": "NEW-S902",
+        "service": "2026-08-12",
+        "statement": "2026-10-03",
+        "original": "2480.00",
+        "balance": "620.00"
+      },
+      "actual": {
+        "account": "NEW-5902",
+        "service": "2026-08-12",
+        "statement": "2026-10-03",
+        "balance": "620.00",
+        "original": "2480.00"
+      },
+      "correct": 4,
+      "total": 5,
+      "unexpected": [
+        [
+          "account",
+          "NEW-5902"
+        ]
+      ],
+      "text": "FICTIONAL TEST DOCUMENT\n\nPATIENT ACCOUNT SUMMARY\n\nAccount #: NEW-5902\n\nService date: 08/12/2026\n\nStatement date: 10/03/2026\nAmount before assistance: $2,480.00\nInsurance payment: $6,300.00\nCurrent balance: $620.00\n\n"
+    },
+    {
+      "file": "statement-tilted.png",
+      "document": "statement",
+      "variant": "tilted",
+      "expected": {
+        "account": "NEW-S902",
+        "service": "2026-08-12",
+        "statement": "2026-10-03",
+        "original": "2480.00",
+        "balance": "620.00"
+      },
+      "actual": {
+        "account": "NEW-5902",
+        "service": "2026-08-12",
+        "statement": "2026-10-03",
+        "balance": "620.00",
+        "original": "2480.00"
+      },
+      "correct": 4,
+      "total": 5,
+      "unexpected": [
+        [
+          "account",
+          "NEW-5902"
+        ]
+      ],
+      "text": "FICTIONAL TEST DOCUMENT\n\nPATIENT ACCOUNT SUMMARY\n\nAccount #: NEW-5902\n\nService date: 08/12/2026\n\nStatement date: 10/03/2026\n\nAmount before assistance: $2,480.00\nInsurance Payment: $6,300.00\nCurrent balance: $620.00\n\n"
+    },
+    {
+      "file": "statement-shadow_blur.png",
+      "document": "statement",
+      "variant": "shadow_blur",
+      "expected": {
+        "account": "NEW-S902",
+        "service": "2026-08-12",
+        "statement": "2026-10-03",
+        "original": "2480.00",
+        "balance": "620.00"
+      },
+      "actual": {
+        "account": "NEW-5902",
+        "service": "2026-08-12",
+        "statement": "2026-10-03",
+        "balance": "620.00",
+        "original": "2480.00"
+      },
+      "correct": 4,
+      "total": 5,
+      "unexpected": [
+        [
+          "account",
+          "NEW-5902"
+        ]
+      ],
+      "text": "FICTIONAL TEST DOCUMENT\n\nPATIENT ACCOUNT SUMMARY\n\nAccount #: NEW-5902\n\nService date: 08/12/2026\n\nStatement date: 10/03/2026\n\nAmount before assistance: $2,480.00\nInsurance payment: $6,300.00\n\nCurrent balance: $620.00\n\n"
+    },
+    {
+      "file": "receipt-clean.png",
+      "document": "receipt",
+      "variant": "clean",
+      "expected": {
+        "account": "NEW-R703",
+        "paid": "500.00",
+        "refund": "125.00"
+      },
+      "actual": {
+        "account": "NEW-R703",
+        "paid": "500.00",
+        "refund": "125.00"
+      },
+      "correct": 3,
+      "total": 3,
+      "unexpected": [],
+      "text": "FICTIONAL TEST DOCUMENT\n\nPAYMENT CONFIRMATION\n\nAccount #: NEW-R703\n\nTransaction reference: P-4492\nTotal patient payments: $500.00\nRefunds received: $125.00\n\nKeep this receipt with your account records.\n\n"
+    },
+    {
+      "file": "receipt-tilted.png",
+      "document": "receipt",
+      "variant": "tilted",
+      "expected": {
+        "account": "NEW-R703",
+        "paid": "500.00",
+        "refund": "125.00"
+      },
+      "actual": {
+        "account": "NEW-R703"
+      },
+      "correct": 1,
+      "total": 3,
+      "unexpected": [],
+      "text": "FICTIONAL TEST DOCUMENT\n\nPAYMENT CONFIRMATION\nAccount #: NEW-R703\nTransaction reference: P-4492\nTotal patient Payments: ¢500.00\nRefunds received: $125, 0p\n\nKeep this receipt with your account records,\n\n"
+    },
+    {
+      "file": "receipt-shadow_blur.png",
+      "document": "receipt",
+      "variant": "shadow_blur",
+      "expected": {
+        "account": "NEW-R703",
+        "paid": "500.00",
+        "refund": "125.00"
+      },
+      "actual": {
+        "account": "NEW-R703",
+        "paid": "500.00",
+        "refund": "125.00"
+      },
+      "correct": 3,
+      "total": 3,
+      "unexpected": [],
+      "text": "FICTIONAL TEST DOCUMENT\n\nPAYMENT CONFIRMATION\n\nAccount #: NEW-R703\nTransaction reference: P-4492\nTotal patient payments: $500.00\nRefunds received: $125.00\n\nKeep this receipt with your account records.\n\n"
+    },
+    {
+      "file": "denied-clean.png",
+      "document": "denied",
+      "variant": "clean",
+      "expected": {
+        "account": "NEW-D604"
+      },
+      "actual": {
+        "account": "NEW-D604"
+      },
+      "correct": 1,
+      "total": 1,
+      "unexpected": [],
+      "text": "FICTIONAL TEST DOCUMENT\n\nASSISTANCE DECISION: DENIED\n\nAccount #: NEW-D604\n\nYour request was not approved.\nPreviously requested discount: 80%\nDecision date: 09/18/2026\n\nThis letter does not grant a discount.\n\n"
+    },
+    {
+      "file": "denied-tilted.png",
+      "document": "denied",
+      "variant": "tilted",
+      "expected": {
+        "account": "NEW-D604"
+      },
+      "actual": {
+        "account": "NEW-D604"
+      },
+      "correct": 1,
+      "total": 1,
+      "unexpected": [],
+      "text": "FICTIONAL TEST DOCUMENT\n\nASSISTANCE DECISION: DENIED\n\nAccount #: NEW-D604\n\nYour request was not approved.\nPreviously requested discount: 809,\nDecision date: 09/18/2026\n\nThis letter does not grant a discount.\n\n"
+    },
+    {
+      "file": "denied-shadow_blur.png",
+      "document": "denied",
+      "variant": "shadow_blur",
+      "expected": {
+        "account": "NEW-D604"
+      },
+      "actual": {
+        "account": "NEW-D604"
+      },
+      "correct": 1,
+      "total": 1,
+      "unexpected": [],
+      "text": "FICTIONAL TEST DOCUMENT\n\nASSISTANCE DECISION: DENIED\n\nAccount #: NEW-D604\n\nYour request was not approved.\nPreviously requested discount: 80%\nDecision date: 09/18/2026\n\nThis letter does not grant a discount.\n\n"
+    },
+    {
+      "file": "pending-clean.png",
+      "document": "pending",
+      "variant": "clean",
+      "expected": {
+        "account": "NEW-P505"
+      },
+      "actual": {
+        "account": "NEW-P505"
+      },
+      "correct": 1,
+      "total": 1,
+      "unexpected": [],
+      "text": "FICTIONAL TEST DOCUMENT\n\nAPPLICATION UNDER REVIEW\nAccount #: NEW-P505\nFinancial assistance is pending.\nIf approved, discount: 100%\n\nPlease send the requested documents.\n\n"
+    },
+    {
+      "file": "pending-tilted.png",
+      "document": "pending",
+      "variant": "tilted",
+      "expected": {
+        "account": "NEW-P505"
+      },
+      "actual": {
+        "account": "NEW-P505"
+      },
+      "correct": 1,
+      "total": 1,
+      "unexpected": [],
+      "text": "FICTIONAL TEST DOCUMENT\n\nAPPLICATION UNDER REVIEW\n\nAccount #: NEW-P505\nFinancial assistance js pending.\nIf approved, discount: 100%\n\nPlease send the requested documents,\n\n"
+    },
+    {
+      "file": "pending-shadow_blur.png",
+      "document": "pending",
+      "variant": "shadow_blur",
+      "expected": {
+        "account": "NEW-P505"
+      },
+      "actual": {
+        "account": "NEW-P505"
+      },
+      "correct": 1,
+      "total": 1,
+      "unexpected": [],
+      "text": "FICTIONAL TEST DOCUMENT\n\nAPPLICATION UNDER REVIEW\nAccount #: NEW-P505\nFinancial assistance is pending.\nIf approved, discount: 100%\n\nPlease send the requested documents.\n\n"
+    },
+    {
+      "file": "insurance-clean.png",
+      "document": "insurance",
+      "variant": "clean",
+      "expected": {
+        "account": "NEW-E406"
+      },
+      "actual": {
+        "account": "NEW-E406"
+      },
+      "correct": 1,
+      "total": 1,
+      "unexpected": [],
+      "text": "FICTIONAL TEST DOCUMENT\n\nEXPLANATION OF BENEFITS\n\nThis is not a bill.\n\nAccount #: NEW-E406\n\nPatient responsibility: $750.00\nAmount due: $750.00\n\nService date: 08/12/2026\n\nYour provider will send a separate statement.\n\n"
+    },
+    {
+      "file": "insurance-tilted.png",
+      "document": "insurance",
+      "variant": "tilted",
+      "expected": {
+        "account": "NEW-E406"
+      },
+      "actual": {
+        "account": "NEW-E406"
+      },
+      "correct": 1,
+      "total": 1,
+      "unexpected": [],
+      "text": "FICTIONAL TEST DOCUMENT\n\nEXPLANATION OF BENEFITS\n\nThis is not a bil],\n\nAccount #: NEW-E406\n\nPatient responsibility: $750.00\nAmount due; $750.00\n\nService date: 08/12/2026\n\nYour provider will send a Separate statement.\n\n"
+    },
+    {
+      "file": "insurance-shadow_blur.png",
+      "document": "insurance",
+      "variant": "shadow_blur",
+      "expected": {
+        "account": "NEW-E406"
+      },
+      "actual": {
+        "account": "NEW-E406"
+      },
+      "correct": 1,
+      "total": 1,
+      "unexpected": [],
+      "text": "TIONAL TEST DOCUME\n\nEXPLANATION OF BENEFITS\n\nThis is not a bill.\n\nAccount #: NEW-E406\n\nPatient responsibility: $750.00\nAmount due: $750.00\n\nService date: 08/12/2026\n\nYour provider will send a separate statement.\n\n"
+    },
+    {
+      "file": "failed-clean.png",
+      "document": "failed",
+      "variant": "clean",
+      "expected": {
+        "account": "NEW-F307"
+      },
+      "actual": {
+        "account": "NEW-F307"
+      },
+      "correct": 1,
+      "total": 1,
+      "unexpected": [],
+      "text": "FICTIONAL TEST DOCUMENT\n\nPAYMENT FAILED\n\nAccount #: NEW-F307\nPayment amount: $350.00\nNo funds were received.\n\nPlease contact the billing office.\n\n"
+    },
+    {
+      "file": "failed-tilted.png",
+      "document": "failed",
+      "variant": "tilted",
+      "expected": {
+        "account": "NEW-F307"
+      },
+      "actual": {
+        "account": "NEW-F307"
+      },
+      "correct": 1,
+      "total": 1,
+      "unexpected": [],
+      "text": "FICTIONAL TEST DOCUMENT\n\nPAYMENT FAILED\n\nAccount #: NEW-F307\nPayment amount: $350.00\nNo funds were received.\n\nPlease contact the billing office.\n\n"
+    },
+    {
+      "file": "failed-shadow_blur.png",
+      "document": "failed",
+      "variant": "shadow_blur",
+      "expected": {
+        "account": "NEW-F307"
+      },
+      "actual": {
+        "account": "NEW-F307"
+      },
+      "correct": 1,
+      "total": 1,
+      "unexpected": [],
+      "text": "FICTIONAL T DOCUMENT\n\nPAYMENT FAILED\n\nAccount #: NEW-F307\nPayment amount: $350.00\nNo funds were received.\n\nPlease contact the billing office.\n\n"
+    },
+    {
+      "file": "conflict-clean.png",
+      "document": "conflict",
+      "variant": "clean",
+      "expected": {},
+      "actual": {},
+      "correct": 0,
+      "total": 0,
+      "unexpected": [],
+      "text": "FICTIONAL TEST DOCUMENT\n\nTWO ACCOUNTS - MERGED DOCUMENT\n\nAccount #: NEW-A208\nAmount due: $100.00\nAccount #: NEW-B109\nAmount due: $200.00\n\nUse a separate statement for each account.\n\n"
+    },
+    {
+      "file": "conflict-tilted.png",
+      "document": "conflict",
+      "variant": "tilted",
+      "expected": {},
+      "actual": {},
+      "correct": 0,
+      "total": 0,
+      "unexpected": [],
+      "text": "FICTIONAL TEST DOCUMENT\n\nTWO ACCOUNTS - MERGED DOCUMENT\n\nAccount #: NEW-A208\nAmount dye: $100.00\nAccount #: NEW-B109\nAmount dye: $200.00\n\nUse a separate Statement for each account.\n\n"
+    },
+    {
+      "file": "conflict-shadow_blur.png",
+      "document": "conflict",
+      "variant": "shadow_blur",
+      "expected": {},
+      "actual": {},
+      "correct": 0,
+      "total": 0,
+      "unexpected": [],
+      "text": "FICTIONAL TEST DOCUMENT\n\nTWO ACCOUNTS - MERGED DOCUMENT\nAccount #: NEW-A208\nAmount due: $100.00\nAccount #: NEW-B109\nAmount due: $200.00\n\nUse a separate statement for each account.\n\n"
+    }
+  ]
+}

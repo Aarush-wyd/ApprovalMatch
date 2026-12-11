@@ -1,0 +1,186 @@
+[
+  {
+    "file": "approval-clean.png",
+    "label": "approval",
+    "variant": "clean",
+    "text": "FICTIONAL DOCUMENT\nFinancial assistance approval\nYour request for assistance has been approved.\nAccount #: TEST-A719\nApproved discount: 80%\nDecision date: 2026-09-12\nCovered care from: 2026-08-01\nCovered care through: 2026-08-31\nKeep this letter for your records.",
+    "expectedFields": {
+      "account": "TEST-A719",
+      "percent": "80",
+      "determined": "2026-09-12",
+      "from": "2026-08-01",
+      "to": "2026-08-31"
+    }
+  },
+  {
+    "file": "approval-rotated.png",
+    "label": "approval",
+    "variant": "rotated",
+    "text": "FICTIONAL DOCUMENT\nFinancial assistance approval\nYour request for assistance has been approved.\nAccount #: TEST-A719\nApproved discount: 80%\nDecision date: 2026-09-12\nCovered care from: 2026-08-01\nCovered care through: 2026-08-31\nKeep this letter for your records.",
+    "expectedFields": {
+      "account": "TEST-A719",
+      "percent": "80",
+      "determined": "2026-09-12",
+      "from": "2026-08-01",
+      "to": "2026-08-31"
+    }
+  },
+  {
+    "file": "approval-low_contrast.png",
+    "label": "approval",
+    "variant": "low_contrast",
+    "text": "FICTIONAL DOCUMENT\nFinancial assistance approval\nYour request for assistance has been approved.\nAccount #: TEST-A719\nApproved discount: 80%\nDecision date: 2026-09-12\nCovered care from: 2026-08-01\nCovered care through: 2026-08-31\nKeep this letter for your records.",
+    "expectedFields": {
+      "account": "TEST-A719",
+      "percent": "80",
+      "determined": "2026-09-12",
+      "from": "2026-08-01",
+      "to": "2026-08-31"
+    }
+  },
+  {
+    "file": "approval-small_blurred.png",
+    "label": "approval",
+    "variant": "small_blurred",
+    "text": "FICTIONAL DOCUMENT\nFinancial assistance approval\nYour request for assistance has been approved.\nAccount #: TEST-A719\nApproved discount: 80%\nDecision date: 2026-09-12\nCovered care from: 2026-08-01\nCovered care through: 2026-08-31\nKeep this letter for your records.",
+    "expectedFields": {
+      "account": "TEST-A719",
+      "percent": "80",
+      "determined": "2026-09-12",
+      "from": "2026-08-01",
+      "to": "2026-08-31"
+    }
+  },
+  {
+    "file": "bill-clean.png",
+    "label": "bill",
+    "variant": "clean",
+    "text": "FICTIONAL DOCUMENT\nPatient billing statement\nPlease pay the outstanding balance.\nAccount #: TEST-B482\nDate of Service: 08/17/2026\nStatement date: 10/02/2026\nAmount before assistance: $1,250.00\nCurrent balance: $250.00\nInsurance adjustments are listed separately.",
+    "expectedFields": {
+      "account": "TEST-B482",
+      "service": "2026-08-17",
+      "statement": "2026-10-02",
+      "original": "1250.00",
+      "balance": "250.00"
+    }
+  },
+  {
+    "file": "bill-rotated.png",
+    "label": "bill",
+    "variant": "rotated",
+    "text": "FICTIONAL DOCUMENT\nPatient billing statement\nPlease pay the outstanding balance.\nAccount #: TEST-B482\nDate of Service: 08/17/2026\nStatement date: 10/02/2026\nAmount before assistance: $1,250.00\nCurrent balance: $250.00\nInsurance adjustments are listed separately.",
+    "expectedFields": {
+      "account": "TEST-B482",
+      "service": "2026-08-17",
+      "statement": "2026-10-02",
+      "original": "1250.00",
+      "balance": "250.00"
+    }
+  },
+  {
+    "file": "bill-low_contrast.png",
+    "label": "bill",
+    "variant": "low_contrast",
+    "text": "FICTIONAL DOCUMENT\nPatient billing statement\nPlease pay the outstanding balance.\nAccount #: TEST-B482\nDate of Service: 08/17/2026\nStatement date: 10/02/2026\nAmount before assistance: $1,250.00\nCurrent balance: $250.00\nInsurance adjustments are listed separately.",
+    "expectedFields": {
+      "account": "TEST-B482",
+      "service": "2026-08-17",
+      "statement": "2026-10-02",
+      "original": "1250.00",
+      "balance": "250.00"
+    }
+  },
+  {
+    "file": "bill-small_blurred.png",
+    "label": "bill",
+    "variant": "small_blurred",
+    "text": "FICTIONAL DOCUMENT\nPatient billing statement\nPlease pay the outstanding balance.\nAccount #: TEST-B482\nDate of Service: 08/17/2026\nStatement date: 10/02/2026\nAmount before assistance: $1,250.00\nCurrent balance: $250.00\nInsurance adjustments are listed separately.",
+    "expectedFields": {
+      "account": "TEST-B482",
+      "service": "2026-08-17",
+      "statement": "2026-10-02",
+      "original": "1250.00",
+      "balance": "250.00"
+    }
+  },
+  {
+    "file": "payment-clean.png",
+    "label": "payment",
+    "variant": "clean",
+    "text": "FICTIONAL DOCUMENT\nPayment receipt\nWe received your card payment for this account.\nAccount #: TEST-C356\nPayment amount: $375.00\nRefunds received: $25.00\nTransaction confirmation: TX-721\nRetain this receipt for your records.",
+    "expectedFields": {
+      "account": "TEST-C356",
+      "paid": "375.00",
+      "refund": "25.00"
+    }
+  },
+  {
+    "file": "payment-rotated.png",
+    "label": "payment",
+    "variant": "rotated",
+    "text": "FICTIONAL DOCUMENT\nPayment receipt\nWe received your card payment for this account.\nAccount #: TEST-C356\nPayment amount: $375.00\nRefunds received: $25.00\nTransaction confirmation: TX-721\nRetain this receipt for your records.",
+    "expectedFields": {
+      "account": "TEST-C356",
+      "paid": "375.00",
+      "refund": "25.00"
+    }
+  },
+  {
+    "file": "payment-low_contrast.png",
+    "label": "payment",
+    "variant": "low_contrast",
+    "text": "FICTIONAL DOCUMENT\nPayment receipt\nWe received your card payment for this account.\nAccount #: TEST-C356\nPayment amount: $375.00\nRefunds received: $25.00\nTransaction confirmation: TX-721\nRetain this receipt for your records.",
+    "expectedFields": {
+      "account": "TEST-C356",
+      "paid": "375.00",
+      "refund": "25.00"
+    }
+  },
+  {
+    "file": "payment-small_blurred.png",
+    "label": "payment",
+    "variant": "small_blurred",
+    "text": "FICTIONAL DOCUMENT\nPayment receipt\nWe received your card payment for this account.\nAccount #: TEST-C356\nPayment amount: $375.00\nRefunds received: $25.00\nTransaction confirmation: TX-721\nRetain this receipt for your records.",
+    "expectedFields": {
+      "account": "TEST-C356",
+      "paid": "375.00",
+      "refund": "25.00"
+    }
+  },
+  {
+    "file": "eob-clean.png",
+    "label": "eob",
+    "variant": "clean",
+    "text": "FICTIONAL DOCUMENT\nExplanation of benefits - not a bill\nYour health plan processed this claim.\nAccount #: TEST-D628\nAllowed amount: $920.00\nDeductible and coinsurance apply.\nThe provider will send a separate bill.\nThis statement explains insurance benefits.",
+    "expectedFields": {
+      "account": "TEST-D628"
+    }
+  },
+  {
+    "file": "eob-rotated.png",
+    "label": "eob",
+    "variant": "rotated",
+    "text": "FICTIONAL DOCUMENT\nExplanation of benefits - not a bill\nYour health plan processed this claim.\nAccount #: TEST-D628\nAllowed amount: $920.00\nDeductible and coinsurance apply.\nThe provider will send a separate bill.\nThis statement explains insurance benefits.",
+    "expectedFields": {
+      "account": "TEST-D628"
+    }
+  },
+  {
+    "file": "eob-low_contrast.png",
+    "label": "eob",
+    "variant": "low_contrast",
+    "text": "FICTIONAL DOCUMENT\nExplanation of benefits - not a bill\nYour health plan processed this claim.\nAccount #: TEST-D628\nAllowed amount: $920.00\nDeductible and coinsurance apply.\nThe provider will send a separate bill.\nThis statement explains insurance benefits.",
+    "expectedFields": {
+      "account": "TEST-D628"
+    }
+  },
+  {
+    "file": "eob-small_blurred.png",
+    "label": "eob",
+    "variant": "small_blurred",
+    "text": "FICTIONAL DOCUMENT\nExplanation of benefits - not a bill\nYour health plan processed this claim.\nAccount #: TEST-D628\nAllowed amount: $920.00\nDeductible and coinsurance apply.\nThe provider will send a separate bill.\nThis statement explains insurance benefits.",
+    "expectedFields": {
+      "account": "TEST-D628"
+    }
+  }
+]
